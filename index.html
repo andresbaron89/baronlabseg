@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BARON LABSEG | Seguridad y Salud en el Trabajo</title>
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f2b48;
+            --secondary: #e5a823;
+            --light-bg: #f4f7f9;
+            --text: #333333;
+            --white: #ffffff;
+            --whatsapp-green: #25d366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            color: var(--text);
+            background-color: var(--light-bg);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary);
+        }
+
+        .header-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .header-title span {
+            color: var(--secondary);
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #dcdcdc;
+            margin-top: 5px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(15, 43, 72, 0.9), rgba(15, 43, 72, 0.9)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80') center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 1.5rem;
+        }
+
+        .hero h2 {
+            font-size: 1.8rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background-color: var(--whatsapp-green);
+            color: var(--white);
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+
+        .btn-cta:hover {
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 1.6rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary);
+            margin: 8px auto 0;
+        }
+
+        .grid-services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h3 i {
+            color: var(--secondary);
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card ul li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 20px;
+            font-size: 0.95rem;
+        }
+
+        .card ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        /* Metodología */
+        .metodologia-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .meto-box {
+            background: var(--primary);
+            color: var(--white);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .meto-box .letra {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+
+        /* Float WA */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--whatsapp-green);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-title">BARON <span>LABSEG</span></div>
+        <div class="subtitle">SEGURIDAD Y SALUD EN EL TRABAJO</div>
+    </header>
+
+    <section class="hero">
+        <h2>"Protegemos personas. Fortalecemos empresas. Construimos confianza."</h2>
+        <p>¡Evite sanciones y proteja a su equipo de trabajo! Solicite hoy una evaluación de diagnóstico inicial según la Res. 0312.</p>
+        <a href="https://wa.me/573115153366?text=Hola,%20deseo%20solicitar%20un%20diagnóstico%20inicial%20de%20SST" class="btn-cta" target="_blank">
+            <i class="fab fa-whatsapp"></i> Solicitar Evaluación Diagnóstica
+        </a>
+    </section>
+
+    <div class="container">
+        
+        <h2 class="section-title">Nuestros Servicios Principales</h2>
+        
+        <div class="grid-services">
+            <div class="card">
+                <h3><i class="fas fa-shield-alt"></i> Sistemas de Gestión SST</h3>
+                <ul>
+                    <li>Evaluación Estándares Mínimos (Res. 0312)</li>
+                    <li>Diseño e Implementación a la medida</li>
+                    <li>Matrices Legal e IPEVR (Peligros y Riesgos)</li>
+                    <li>Acompañamiento Técnico Continuo</li>
+                    <li>Preparación Visitas ARL y MinTrabajo</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-ambulance"></i> Emergencias y Contingencias</h3>
+                <ul>
+                    <li>Planes Integrales de Emergencia y Evacuación</li>
+                    <li>Análisis de Vulnerabilidad</li>
+                    <li>Procedimientos Operativos Normalizados (PON)</li>
+                    <li>Formación y Capacitación de Brigadas</li>
+                    <li>Simulacros de Emergencia</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-search-plus"></i> Auditoría e Inspección</h3>
+                <ul>
+                    <li>Auditorías de Cumplimiento (Internas/Externas)</li>
+                    <li>Inspecciones Planeadas de Seguridad</li>
+                    <li>Investigación Técnica de Accidentes de Trabajo</li>
+                    <li>Planes de Mejoramiento y Corrección</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-user-graduate"></i> Capacitación y Formación</h3>
+                <ul>
+                    <li>Jornadas Presenciales y Virtuales</li>
+                    <li>Programas Preventivos de Salud y Bioseguridad</li>
+                    <li>Formación para Comités (COPASST/CCL)</li>
+                    <li>Cultura de Autocuidado</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 3rem;">Metodología Estratégica: B.A.R.O.N.</h2>
+        <div class="metodologia-grid">
+            <div class="meto-box">
+                <div class="letra">B</div>
+                <b>BUSCAR</b>
+                <p style="font-size: 0.8rem; margin-top: 5px;">Diagnóstico inicial y evaluación.</p>
+            </div>
+            <div class="meto-box">
+                <div class="letra">A</div>
+                <b>ANALIZAR</b>
+                <p style="font-size: 0.8rem; margin-top: 5px;">Identificación de riesgos y matriz legal.</p>
+            </div>
+            <div class="meto-box">
+                <div class="letra">R</div>
+                <b>RESOLVER</b>
+                <p style="font-size: 0.8rem; margin-top: 5px;">Diseño e implementación.</p>
+            </div>
+            <div class="meto-box">
+                <div class="letra">O</div>
+                <b>OPTIMIZAR</b>
+                <p style="font-size: 0.8rem; margin-top: 5px;">Auditorías, medición y seguimiento.</p>
+            </div>
+            <div class="meto-box">
+                <div class="letra">N</div>
+                <b>NORMALIZAR</b>
+                <p style="font-size: 0.8rem; margin-top: 5px;">Mejora continua y respaldo.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><b>BARON LABSEG</b> - Soluciones Integrales en SST y Gestión del Riesgo</p>
+        <p>Ubicación: Chía, Cundinamarca | Cobertura Nacional</p>
+        <p>Email: <a href="mailto:baronlabseg@gmail.com">baronlabseg@gmail.com</a> | Tel/WhatsApp: <a href="https://wa.me/573115153366">311 515 3366</a></p>
+    </footer>
+
+    <!-- Botón Flotante WhatsApp -->
+    <a href="https://wa.me/573115153366?text=Hola!%20Vengo%20desde%20su%20página%20web%20y%20me%20gustaría%20solicitar%20información." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
